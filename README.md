@@ -13,7 +13,7 @@
 Final-year Computer Science (CSIT) undergraduate at **Reva University, Bengaluru** (CGPA 8.33, graduating 2027). I enjoy building **backend-heavy full-stack products** and **AI-powered systems**, and I've solved **180+ DSA problems** across coding platforms.
 
 - 🔭 Building: AI-driven platforms with Spring Boot + FastAPI microservices
-- 🧠 Exploring: RAG pipelines, local LLMs (Llama 3.2 via Ollama), vector databases
+- 🧠 Exploring: LangGraph agents, RAG pipelines, local LLMs (Llama 3.2 via Ollama), vector databases
 - 🏆 Hackathons: Build for Bengaluru (12-hr), SUNHACKS 2025
 - 📫 Reach me: darshanhd2004@gmail.com
 
@@ -26,6 +26,14 @@ Final-year Computer Science (CSIT) undergraduate at **Reva University, Bengaluru
 **Web & Backend**
 
 ![Web](https://skillicons.dev/icons?i=react,tailwind,spring,express,fastapi,html,css&theme=dark)
+
+**AI / LLM**
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
 **Databases & Tools**
 
@@ -48,6 +56,15 @@ Microservices-based platform for auth, resume management, coding interviews and 
 - Admin-approved test cases and a topic-strength analytics dashboard
 
 `Spring Boot` `FastAPI` `React` `MySQL` `Judge0` `ChromaDB` `Ollama`
+
+### ▶️ [YouTube to Content](https://github.com/hdDARSHAN007)
+Paste a YouTube link and get a title and a full blog post, generated in the browser.
+- Stateful **LangGraph** workflow with 3 nodes (`get_transcript` → `generate_title` → `generate_content`) sharing one state
+- **Conditional routing** that skips the fetch node when a transcript is already provided, powering the paste-transcript fallback
+- **Multilingual transcript fallback** (English first, then any available language such as Malayalam or Tamil)
+- Powered by **Groq (gpt-oss-120b)** with a configurable model; deployed on **Streamlit Community Cloud**
+
+`Python` `LangGraph` `LangChain` `Groq` `Streamlit`
 
 ### 🏏 [IPL Run Rate & Win Probability Predictor](https://github.com/hdDARSHAN007)
 ML model trained on the Kaggle IPL dataset to predict run rate and win probability.
